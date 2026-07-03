@@ -18,9 +18,8 @@
 ✅ endsWith()
 ✅ substring()
 ✅ replace()
-
+✅ Methods()
 🔄 Currently Learning
-🔜 Methods
 🔜 Classes & Objects
 🔜 Constructors
 🔜 OOPS
