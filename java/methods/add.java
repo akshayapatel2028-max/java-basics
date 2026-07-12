@@ -1,12 +1,11 @@
-public class add {
-    static void calculate(int a,int b){
-        System.out.println("Sum: " + (a+b));
-        System.out.println("Difference: " + (a-b));
-        System.out.println("Product: " + (a*b));
-        System.out.println("Quotient: " + (a/b));
-    }
-    public static void main(String[]args){
-        calculate(10,20);
-    }
-    // calculate.close(); // This line is not valid for a static method
+public class Main {
+static int calculate(int a,int b){
+return a+b;
 }
+public static void main(String[]args) {
+    int total=calculate(10,20); // calling the method
+    int finalResult=total+200;
+    System.out.println("Final value: " + finalResult);
+    System.out.println("Total value: " + total);
+}
+    }
