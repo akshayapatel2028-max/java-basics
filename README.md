@@ -19,7 +19,7 @@
 ✅ substring()
 ✅ replace()
 ✅ Methods()
-🔄 Currently Learning
+Currently Learning
 🔜 Classes & Objects
 🔜 Constructors
 🔜 OOPS
